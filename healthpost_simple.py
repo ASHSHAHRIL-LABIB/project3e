@@ -58,7 +58,7 @@ class HealthPost:
         self.clear()
         box = ttk.Frame(self.root, padding=30)
         box.pack(expand=True)
-        ttk.Label(box, text="HealthPost Login", font=("Arial", 18)).pack(pady=10)
+        ttk.Label(box, text="HealthPost Login conflict", font=("Arial", 18)).pack(pady=10)
         ttk.Label(box, text="Username").pack()
         self.username = ttk.Entry(box)
         self.username.pack(pady=4)
