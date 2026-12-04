@@ -58,7 +58,7 @@ class HealthPost:
         self.clear()
         box = ttk.Frame(self.root, padding=30)
         box.pack(expand=True)
-        ttk.Label(box, text="HealthPost Login merge", font=("Arial", 18)).pack(pady=10)
+        ttk.Label(box, text="HealthPost Login", font=("Arial", 18)).pack(pady=10)
         ttk.Label(box, text="Username").pack()
         self.username = ttk.Entry(box)
         self.username.pack(pady=4)
@@ -74,7 +74,7 @@ class HealthPost:
         ):
             self.main()
         else:
-            messagebox.showerror("Login failed", "Wrong username or password")
+            messagebox.showerror("Login failed2", "Wrong username or password")
 
     def main(self):
         self.clear()
