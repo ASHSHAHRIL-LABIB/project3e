@@ -58,7 +58,15 @@ class HealthPost:
         self.clear()
         box = ttk.Frame(self.root, padding=30)
         box.pack(expand=True)
+<<<<<<< HEAD
+<<<<<<< HEAD
         ttk.Label(box, text="HealthPost Login", font=("Arial", 18)).pack(pady=10)
+=======
+        ttk.Label(box, text="HealthPost Login", font=("Arial", 18)).pack(pady=10)
+>>>>>>> main
+=======
+        ttk.Label(box, text="HealthPost Login", font=("Arial", 18)).pack(pady=10)
+>>>>>>> main
         ttk.Label(box, text="Username").pack()
         self.username = ttk.Entry(box)
         self.username.pack(pady=4)
@@ -66,7 +74,7 @@ class HealthPost:
         self.password = ttk.Entry(box, show="*")
         self.password.pack(pady=4)
         ttk.Button(box, text="Login", command=self.check_login).pack(pady=10)
-        ttk.Label(box, text="First login: admin / admin").pack()
+        ttk.Label(box, text="First login2: admin / admin").pack()
 
     def check_login(self):
         if self.authentication_service.authenticate(
