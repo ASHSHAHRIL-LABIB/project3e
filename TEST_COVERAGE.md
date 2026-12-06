@@ -12,3 +12,4 @@ Run with:
 ```text
 python -m pytest --cov=services --cov=repository --cov=stock_strategy --cov-report=term-missing tests\test_core.py
 ```
+//just a comment

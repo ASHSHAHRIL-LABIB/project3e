@@ -58,15 +58,15 @@ class HealthPost:
         self.clear()
         box = ttk.Frame(self.root, padding=30)
         box.pack(expand=True)
-<<<<<<< HEAD
-<<<<<<< HEAD
+#<<<<<<< HEAD
+#<<<<<<< HEAD
         ttk.Label(box, text="HealthPost Login", font=("Arial", 18)).pack(pady=10)
-=======
+#=======
         ttk.Label(box, text="HealthPost Login", font=("Arial", 18)).pack(pady=10)
->>>>>>> main
-=======
+#>>>>>>> main
+#=======
         ttk.Label(box, text="HealthPost Login", font=("Arial", 18)).pack(pady=10)
->>>>>>> main
+#>>>>>>> main
         ttk.Label(box, text="Username").pack()
         self.username = ttk.Entry(box)
         self.username.pack(pady=4)
