@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Database files
+*.db
+
+# Recovery backups
+recovery/
+
+# Google OAuth credentials
+credentials.json
+token.json
+
+# Environment variables
+.env
